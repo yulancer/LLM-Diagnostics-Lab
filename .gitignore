@@ -1,0 +1,10 @@
+bin/
+obj/
+.cli/
+.idea/
+.vs/
+.env
+runs/
+.venv/
+__pycache__/
+*.csv
